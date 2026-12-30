@@ -665,3 +665,41 @@ header .nav-actions .btn {
     max-height: 260px;
   }
 }
+
+/* Quotation builder and quote summary — scoped visual polish */
+.quote-builder{
+  background:#fff;border:1px solid #dce8e0;border-radius:18px;
+  padding:22px;box-shadow:0 6px 20px #173b2410;
+}
+.quote-builder .form-label{
+  display:block;font-size:14px;font-weight:700;color:#243b30;
+  margin:14px 0 6px;
+}
+.quote-builder .form-label:first-child{margin-top:0}
+.quote-builder .quote-cost-input{
+  width:100%;box-sizing:border-box;min-height:48px;
+  border:1px solid #cddbd2;border-radius:10px;background:#f8fbf9;
+  color:#172b20;font-size:16px;padding:10px 14px;
+}
+.quote-builder .quote-cost-input:focus{
+  outline:2px solid #147a50;outline-offset:2px;background:#fff;
+}
+.quote-builder .quote-live-total{
+  background:#eaf5ee;border:1px solid #c9e5d3;border-radius:14px;
+  padding:18px;margin-top:22px;display:flex;align-items:center;
+  justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+.quote-builder .quote-live-total span{color:#315641;font-weight:650}
+.quote-builder .quote-live-total strong{color:#0f6844;font-size:26px;font-weight:800}
+.quote-panel{border-radius:16px;padding:18px;border:1px solid #dce8e0;background:#f7fbf8}
+.quote-panel .quote-kicker{color:#4c6857;letter-spacing:1.2px}
+.quote-panel .quote-breakdown>div{padding:10px 0}
+.quote-panel .quote-grand-total{border-top:1px solid #cddfd3;padding-top:14px}
+.quote-panel .quote-total{color:#0f6844;font-weight:800}
+.quote-panel .quote-status{background:#e1f1e6;color:#17633f}
+.quote-panel .quote-help{display:block;color:#53685b;margin-top:8px}
+@media(max-width:520px){
+  .quote-builder{padding:15px}
+  .quote-builder .quote-live-total strong{font-size:22px}
+  .quote-panel{padding:14px}
+}
